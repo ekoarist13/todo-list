@@ -1,3 +1,7 @@
+const kolom = document.getElementById("kolom");
+const tombol = document.getElementById("tombol");
+const daftar = document.getElementById("daftar");
+
 tombol.addEventListener("click", function () {
   const tugas = kolom.value;
 
@@ -13,4 +17,4 @@ tombol.addEventListener("click", function () {
     daftar.appendChild(butir);
     kolom.value = "";
   }
-});
+}); 
